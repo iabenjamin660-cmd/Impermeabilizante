@@ -90,6 +90,30 @@ h1, h2 { hyphens: manual; -webkit-hyphens: manual; }
 .clientes { margin-top: var(--s-8); }
 .clientes .logos img { max-width: 100% !important; height: 36px; width: auto; max-width: 140px; object-fit: contain; }
 
+
+/* animações: chuva e aproximação lenta na foto de abertura */
+.hero__media .chuva { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.hero__media .hero__over { z-index: 2; }
+@keyframes aproxima { from { scale: 1.14; } to { scale: 1; } }
+.hero__media > img { animation: aproxima 14s cubic-bezier(.2,.7,.2,1) both; transform-origin: 60% 55%; }
+
+/* entrada suave dos blocos ao rolar */
+.sobe { opacity: 0; translate: 0 32px; transition: opacity .8s cubic-bezier(.2,.7,.2,1) var(--d, 0ms), translate .9s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
+.sobe.is-in { opacity: 1; translate: 0 0; }
+
+/* faixa de clientes em movimento contínuo */
+.faixa { overflow: hidden; margin-top: var(--s-4); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
+.faixa__trilho { display: flex; width: max-content; gap: 72px; align-items: center; animation: desfila 38s linear infinite; }
+.faixa:hover .faixa__trilho { animation-play-state: paused; }
+.faixa__trilho img { height: 40px; width: auto; max-width: none; flex: none; object-fit: contain; }
+@keyframes desfila { to { transform: translateX(calc(-50% - 36px)); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__media > img { animation: none; }
+  .faixa__trilho { animation: none; flex-wrap: wrap; width: auto; gap: 32px; }
+  .faixa__trilho [aria-hidden="true"] { display: none; }
+}
+
 /* botão flutuante do WhatsApp (config/site.json) */
 .wa-float { position: fixed; right: max(24px, calc((100vw - 1280px) / 2)); bottom: max(20px, env(safe-area-inset-bottom)); z-index: 60; width: 60px; height: 60px; border-radius: 999px; display: grid; place-items: center; background: #25d366; color: #fff; box-shadow: 0 8px 24px rgba(15, 42, 74, .28); transition: transform .2s var(--ease, ease); }
 .wa-float:hover { transform: translateY(-2px) scale(1.04); }
@@ -246,17 +270,26 @@ h1, h2 { hyphens: manual; -webkit-hyphens: manual; }
       </div>
       <div class="clientes">
         <p class="t-small muted">Obras para</p>
-        <div class="logos">
-          <img src="img/cliente-governo-parana.png" alt="Governo do Estado do Paraná" loading="lazy">
-          <img src="img/cliente-unimed-curitiba.png" alt="Unimed Curitiba" loading="lazy">
-          <img src="img/cliente-athletico-paranaense.png" alt="Athletico Paranaense" loading="lazy">
-          <img src="img/cliente-total-engenharia.png" alt="Total Engenharia" loading="lazy">
-          <img src="img/cliente-arce.png" alt="Arce" loading="lazy">
-          <img src="img/cliente-dunamis.png" alt="Dunamis Construtora" loading="lazy">
-          <img src="img/cliente-engefy.png" alt="Construtora Engefy" loading="lazy">
-          <img src="img/cliente-jcp-construtora.png" alt="JCP Construtora" loading="lazy">
-          <img src="img/cliente-chesiquimica.png" alt="Chesiquimica" loading="lazy">
-        </div>
+        <div class="faixa"><div class="faixa__trilho">
+          <img src="img/cliente-governo-parana.png" alt="Governo do Estado do Paraná">
+          <img src="img/cliente-unimed-curitiba.png" alt="Unimed Curitiba">
+          <img src="img/cliente-athletico-paranaense.png" alt="Athletico Paranaense">
+          <img src="img/cliente-total-engenharia.png" alt="Total Engenharia">
+          <img src="img/cliente-arce.png" alt="Arce">
+          <img src="img/cliente-dunamis.png" alt="Dunamis Construtora">
+          <img src="img/cliente-engefy.png" alt="Construtora Engefy">
+          <img src="img/cliente-jcp-construtora.png" alt="JCP Construtora">
+          <img src="img/cliente-chesiquimica.png" alt="Chesiquimica">
+          <img aria-hidden="true" src="img/cliente-governo-parana.png" alt="">
+          <img aria-hidden="true" src="img/cliente-unimed-curitiba.png" alt="">
+          <img aria-hidden="true" src="img/cliente-athletico-paranaense.png" alt="">
+          <img aria-hidden="true" src="img/cliente-total-engenharia.png" alt="">
+          <img aria-hidden="true" src="img/cliente-arce.png" alt="">
+          <img aria-hidden="true" src="img/cliente-dunamis.png" alt="">
+          <img aria-hidden="true" src="img/cliente-engefy.png" alt="">
+          <img aria-hidden="true" src="img/cliente-jcp-construtora.png" alt="">
+          <img aria-hidden="true" src="img/cliente-chesiquimica.png" alt="">
+        </div></div>
       </div>
     </div>
   </section>
@@ -294,5 +327,6 @@ h1, h2 { hyphens: manual; -webkit-hyphens: manual; }
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
 <script type="module" src="js/camadas3d.js"></script>
+<script type="module" src="js/animacoes.js"></script>
 </body>
 </html>
