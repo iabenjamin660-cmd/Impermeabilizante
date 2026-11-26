@@ -8,3 +8,4 @@ build/
 !.env.example
 .netlify/
 .DS_Store
+shots/

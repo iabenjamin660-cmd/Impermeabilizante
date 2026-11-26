@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="pt-BR" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oliveira Impermeabilizações: manta asfáltica em Curitiba</title>
+<meta name="description" content="Impermeabilização de lajes, fundações, reservatórios e piscinas em Curitiba e região, com manta asfáltica soldada, teste de estanqueidade e garantia de até 10 anos.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oliveira Impermeabilizações: manta asfáltica em Curitiba">
+<meta property="og:description" content="Manta asfáltica soldada, teste de estanqueidade e garantia de até 10 anos.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ebe7df">
+<!-- <link rel="canonical" href="https://oliveiraimpermeabilizações.com.br/"> -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #ebe7df; --p-surface: #dfd9cd; --p-ink: #0f2a4a; --p-muted: #4b5d75;
+  --p-accent: #0f2a4a; --p-accent-ink: #ebe7df; --p-action: #0f2a4a; --p-action-ink: #ebe7df;
+  --p-inv-bg: #0f2a4a; --p-inv-surface: #1d3654; --p-inv-ink: #ebe7df; --p-inv-muted: #98a0aa;
+  --p-inv-accent: #ebe7df; --p-inv-accent-ink: #0f2a4a; --p-inv-action: #ebe7df; --p-inv-action-ink: #0f2a4a;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.042em;
+  --ly-scale: 0.98;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/photo-chapters/moment.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+/* a marca: a folha do logotipo ao lado do nome */
+.brand-leaf { width: auto; height: 30px; flex: none; }
+.nav__logo { gap: 10px; }
+.brand-rest { margin-left: -10px; }
+h1, h2 { hyphens: manual; -webkit-hyphens: manual; }
+.footer .brand-leaf { height: 40px; }
+
+/* o problema: a fotografia que revela, ao lado do texto */
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(600px, var(--ly-fit)); }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; }
+@media (max-width: 1023px) { .develop { height: auto; aspect-ratio: 4 / 3; margin-top: var(--s-7); } }
+
+/* serviços */
+@media (min-width: 1024px) { #servicos .frame { --ratio: auto; min-height: 440px; } }
+#servicos .rows > li > p { color: var(--ink); }
+
+/* o corte 3D das camadas */
+.camadas { position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--p-bg); height: min(640px, var(--ly-fit)); }
+.camadas__stage { position: absolute; inset: 0; cursor: grab; background: url(img/camadas.jpg) center / cover no-repeat; }
+.camadas.is-drag .camadas__stage { cursor: grabbing; }
+.camadas__stage canvas { display: block; width: 100%; height: 100%; }
+.camadas__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.camadas .btn.camadas__toggle { position: absolute; top: auto; left: var(--s-5); bottom: var(--s-5); z-index: 2; }
+.layer-list { list-style: none; padding: 0; margin: var(--s-6) 0 0; display: grid; gap: 0; }
+.layer-list button { all: unset; box-sizing: border-box; display: grid; grid-template-columns: 22px 1fr; gap: 2px var(--s-4); width: 100%; padding: var(--s-4) 0; border-bottom: 1px solid var(--line); cursor: pointer; min-height: 44px; }
+.layer-list button:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 4px; }
+.layer-list .sw { grid-row: span 2; width: 22px; height: 22px; border-radius: 6px; margin-top: 2px; }
+.layer-list b { font-weight: 500; font-size: var(--t-body); }
+.layer-list span:not(.sw) { grid-column: 2; color: var(--ink); }
+.layer-list button[aria-pressed="true"] b { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.sw--laje { background: #a9a69f; } .sw--primer { background: #2b2119; } .sw--manta { background: #17181a; box-shadow: inset 0 -6px 0 #d8c62a; } .sw--protecao { background: #cfcac0; }
+@media (max-width: 1023px) { .camadas { height: auto; aspect-ratio: 1 / 1; margin-top: var(--s-7); } }
+
+/* garantia */
+.prova { margin: 0; border-radius: var(--r-lg); overflow: hidden; height: min(640px, var(--ly-fit)); }
+.prova > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 60%; display: block; }
+@media (max-width: 1023px) { .prova { height: auto; aspect-ratio: 4 / 5; margin-top: var(--s-7); } }
+
+/* para quem: depoimentos e clientes */
+.depo { margin-top: var(--s-8); }
+.depo blockquote { margin: 0; font: var(--display-weight) var(--t-h4, 22px)/1.3 var(--font-display); letter-spacing: -0.01em; }
+.depo figcaption { margin-top: var(--s-4); font-size: var(--t-small); color: var(--muted); }
+.depo figure { margin: 0; }
+@media (max-width: 639px) { .clientes .logos { grid-template-columns: repeat(3, minmax(0, 1fr)); } .brand-rest { display: none; } }
+.clientes { margin-top: var(--s-8); }
+.clientes .logos img { max-width: 100% !important; height: 36px; width: auto; max-width: 140px; object-fit: contain; }
+
+/* botão flutuante do WhatsApp (config/site.json) */
+.wa-float { position: fixed; right: max(24px, calc((100vw - 1280px) / 2)); bottom: max(20px, env(safe-area-inset-bottom)); z-index: 60; width: 60px; height: 60px; border-radius: 999px; display: grid; place-items: center; background: #25d366; color: #fff; box-shadow: 0 8px 24px rgba(15, 42, 74, .28); transition: transform .2s var(--ease, ease); }
+.wa-float:hover { transform: translateY(-2px) scale(1.04); }
+.wa-float:active { transform: scale(.96); }
+.wa-float:focus-visible { outline: 3px solid var(--p-ink); outline-offset: 3px; }
+.wa-float svg { width: 32px; height: 32px; }
+</style>
+</head>
+<body>
+<!-- type: service
+     deal: hero film, nav nav-split, close close-type, footer footer-columns, rhythm surface-pairs, buttons solid, mark: o logotipo do cliente (a folha)
+     palette: cores da marca (azul-marinho #0f2a4a do logotipo sobre um cinza-argamassa), via start.mjs brand; type schibsted
+     moments: picture-develops (#problema), photo-chapters (#processo)
+     visual 3D: corte das camadas do sistema com manta asfáltica (#manta), exigência de AGENTS.md -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Pular para o conteúdo</a>
+    <a class="nav__logo" href="#top"><img class="brand-leaf" src="img/folha-navy.png" alt="" width="139" height="168">Oliveira<span class="brand-rest">&nbsp;Impermeabilizações</span></a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item"><a class="nav__link" href="#servicos">Serviços</a></div>
+      <div class="nav__item"><a class="nav__link" href="#manta">Manta asfáltica</a></div>
+      <div class="nav__item"><a class="nav__link" href="#processo">Como fazemos</a></div>
+      <div class="nav__item"><a class="nav__link" href="#garantia">Garantia</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="https://wa.me/5541995776745?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impermeabiliza%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Pedir orçamento</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--film" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__media hero__fill">
+        <img src="img/cobertura-ampla.jpg" alt="Cobertura inteira coberta com manta asfáltica soldada, com as faixas sobrepostas e a cidade ao fundo" style="--ly-pos: 50% 55%; --ly-pos-phone: 40% 50%" fetchpriority="high" data-source="client" data-subject="cobertura impermeabilizada pela Oliveira">
+        <div class="hero__over">
+          <div>
+            <h1 id="hero-h">Manta asfáltica com 10 anos de garantia</h1>
+            <p class="hero__lead">Impermeabilização de lajes, fundações, reservatórios e piscinas em Curitiba e região, com manta soldada, membranas e poliuretano. Toda obra passa por teste de estanqueidade.</p>
+            <div class="btn-row"><a class="btn btn--primary" href="https://wa.me/5541995776745?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impermeabiliza%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Pedir orçamento<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="problema" aria-labelledby="problema-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="problema-h">Infiltração em lajes e fundações</h2>
+        </div>
+        <div class="stack-5">
+          <p class="t-lead">Quem está construindo e não impermeabiliza agora vai gastar o dobro depois.</p>
+          <p>Quem já construiu sem proteção convive com umidade, mofo e danos estruturais que crescem a cada chuva. Um serviço mal feito, ou feito com o produto errado, acaba em retrabalho.</p>
+          <p>Por isso começamos pela estrutura: avaliamos o projeto e indicamos o sistema certo para cada parte da obra, da fundação à cobertura.</p>
+          <p><a class="link" href="#processo">Como fazemos uma impermeabilização</a></p>
+        </div>
+      </div>
+      <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="img/cortina-terreno.jpg" alt="Parede de fundação revestida com manta asfáltica antes do aterro, com a terra vermelha ao lado" width="1176" height="730" loading="lazy" data-source="client" data-subject="fundação impermeabilizada"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="servicos" style="--hm: 2" aria-labelledby="servicos-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="servicos-h">Serviços de impermeabilização em Curitiba</h2><p>Manta asfáltica, membranas, poliuretano ou argamassa polimérica, conforme a estrutura.</p></div>
+      <div class="grid grid--top fill" data-peek>
+        <ul class="rows span-6">
+          <li data-peek-to="lajes" tabindex="0"><span class="rows__name">Lajes e coberturas</span><p>Manta asfáltica aderida a maçarico, com todas as emendas soldadas, em lajes expostas e sob proteção.</p></li>
+          <li data-peek-to="fundacoes" tabindex="0"><span class="rows__name">Fundações e cortinas</span><p>Paredes enterradas protegidas da umidade do solo antes do aterro, para não subir para dentro da obra.</p></li>
+          <li data-peek-to="reservatorios" tabindex="0"><span class="rows__name">Reservatórios e caixas</span><p>Fundo, paredes e cantos tratados por dentro, com os encontros reforçados.</p></li>
+          <li data-peek-to="piscinas" tabindex="0"><span class="rows__name">Piscinas</span><p>Impermeabilização do tanque antes do revestimento, com o sistema indicado na avaliação.</p></li>
+        </ul>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" data-peek-for="lajes" src="img/laje-caixas.jpg" alt="Laje de cobertura com manta asfáltica aplicada em volta das caixas de ventilação" loading="lazy" data-source="client" data-subject="laje impermeabilizada">
+          <img class="frame__img" data-peek-for="fundacoes" src="img/fundacao-cortina.jpg" alt="Cortina de concreto com faixas de manta asfáltica soldadas na vertical" loading="lazy" hidden data-source="client" data-subject="cortina impermeabilizada">
+          <img class="frame__img" data-peek-for="reservatorios" src="img/reservatorio.jpg" alt="Interior de um reservatório revestido com manta asfáltica no fundo e nas paredes" loading="lazy" hidden data-source="client" data-subject="reservatório impermeabilizado">
+          <img class="frame__img" data-peek-for="piscinas" src="img/piscina.jpg" alt="Piscina com o tanque impermeabilizado em azul, cheia para o teste" loading="lazy" hidden data-source="client" data-subject="piscina impermeabilizada">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="manta" aria-labelledby="manta-h" data-camadas>
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="manta-h">Manta asfáltica soldada, camada por camada</h2>
+          <p>O padrão mais alto de proteção para lajes e edifícios. A manta é aderida a fogo de maçarico e soldada em todas as emendas, sem deixar ponto de entrada para a água.</p>
+        </div>
+        <ul class="layer-list">
+          <li><button type="button" data-layer="protecao" aria-pressed="false"><span class="sw sw--protecao" aria-hidden="true"></span><b>Proteção mecânica</b><span>Protege a manta do sol e do uso da laje.</span></button></li>
+          <li><button type="button" data-layer="manta" aria-pressed="false"><span class="sw sw--manta" aria-hidden="true"></span><b>Manta asfáltica</b><span>Faixas sobrepostas, com cada emenda soldada.</span></button></li>
+          <li><button type="button" data-layer="primer" aria-pressed="false"><span class="sw sw--primer" aria-hidden="true"></span><b>Primer asfáltico</b><span>Prepara o concreto para a manta aderir.</span></button></li>
+          <li><button type="button" data-layer="laje" aria-pressed="false"><span class="sw sw--laje" aria-hidden="true"></span><b>Laje de concreto</b><span>A estrutura que fica seca por baixo.</span></button></li>
+        </ul>
+      </div>
+      <div class="camadas span-6 start-7">
+        <img class="camadas__poster" src="img/camadas.jpg" alt="Corte da laje com as quatro camadas separadas: concreto, primer, manta asfáltica com emendas soldadas e proteção mecânica" width="737" height="640" loading="lazy" data-source="illustration" data-subject="camadas do sistema">
+        <div class="camadas__stage"></div>
+        <button class="btn btn--secondary camadas__toggle" type="button" data-explode aria-pressed="false">Separar as camadas</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="processo" data-moment="photo-chapters" aria-labelledby="processo-h">
+    <div class="wrap mo-ph">
+      <div class="mo-ph__head"><h2 id="processo-h">Como fazemos uma impermeabilização</h2><p>Da avaliação à entrega, com a nossa equipe na obra e a documentação no final.</p></div>
+      <ol class="mo-ph__list">
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="img/laje-parapeito.jpg" alt="Laje com platibanda de blocos e a manta asfáltica cobrindo o piso até a parede" width="1176" height="730" data-source="client" data-subject="laje em obra"></figure>
+          <h3>Avaliação do projeto</h3>
+          <p>Vamos até a obra, olhamos a estrutura e indicamos o sistema certo para cada parte: manta, membrana, poliuretano ou argamassa.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="img/laje-corredor.jpg" alt="Faixa longa de laje com a manta asfáltica soldada, as impressões amarelas alinhadas e a cidade ao lado" width="1176" height="730" data-source="client" data-subject="manta aplicada"></figure>
+          <h3>Aplicação a maçarico</h3>
+          <p>A manta é aderida a fogo e cada emenda é soldada. Nenhuma sobreposição fica solta para a água achar caminho.</p>
+        </li>
+        <li class="mo-ph__ch">
+          <figure class="mo-ph__pic"><img src="img/rufo-platibanda.jpg" alt="Encontro da manta asfáltica com a platibanda, subindo pela parede até o rufo" width="1176" height="730" data-source="client" data-subject="arremate de platibanda"></figure>
+          <h3>Arremates e encontros</h3>
+          <p>Platibandas, rodapés e cantos, onde a infiltração costuma começar, recebem o mesmo cuidado da área aberta.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="garantia" aria-labelledby="garantia-h">
+    <div class="wrap grid grid--top">
+      <div class="span-5">
+        <div class="section-head"><h2 id="garantia-h">Garantia de 10 anos, com teste antes da entrega</h2></div>
+        <ul class="rows">
+          <li><span class="rows__name">10 anos de garantia</span><p>O dobro do que a maioria oferece. Seguimos a norma ABNT NBR 9952 e entregamos certificado de garantia.</p></li>
+          <li><span class="rows__name">Testado antes de entregar</span><p>Todo serviço passa por teste de estanqueidade: a área fica sob água antes da liberação.</p></li>
+          <li><span class="rows__name">Agilidade do início ao fim</span><p>Atendimento rápido e execução no prazo. Sem enrolação.</p></li>
+          <li><span class="rows__name">Experiência em grandes obras</span><p>Atendemos engenheiros, empreiteiras, síndicos e indústrias.</p></li>
+        </ul>
+      </div>
+      <figure class="prova span-6 start-7"><img src="img/teste-estanqueidade.jpg" alt="Laje alagada durante o teste de estanqueidade, com a manta asfáltica sob a lâmina d'água e uma araucária ao fundo" width="490" height="862" loading="lazy" data-source="client" data-subject="teste de estanqueidade"></figure>
+    </div>
+  </section>
+
+  <section class="section" id="clientes" aria-labelledby="clientes-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="clientes-h">Clientes: engenheiros, construtoras e síndicos</h2>
+        <p class="t-lead">A impermeabilização certa, feita na hora certa, é o melhor investimento da obra: margem de lucro maior, menos chamados de garantia e mais reputação.</p>
+      </div>
+      <div class="depo grid">
+        <figure class="span-4"><blockquote>“Serviço impecável. Contratei para uma obra de grande porte e entregaram no prazo com laudo técnico. Não tive nenhum problema depois.”</blockquote><figcaption>Engenheiro, Curitiba</figcaption></figure>
+        <figure class="span-4"><blockquote>“Como síndico, precisava de uma empresa confiável. A Oliveira resolveu o problema de infiltração do condomínio definitivamente.”</blockquote><figcaption>Síndico de condomínio, Curitiba</figcaption></figure>
+        <figure class="span-4"><blockquote>“Impermeabilizaram minha laje antes de cobrir. Fizeram o teste antes de liberar e me deram toda a documentação.”</blockquote><figcaption>Empreiteiro, Região Metropolitana de Curitiba</figcaption></figure>
+      </div>
+      <div class="clientes">
+        <p class="t-small muted">Obras para</p>
+        <div class="logos">
+          <img src="img/cliente-governo-parana.png" alt="Governo do Estado do Paraná" loading="lazy">
+          <img src="img/cliente-unimed-curitiba.png" alt="Unimed Curitiba" loading="lazy">
+          <img src="img/cliente-athletico-paranaense.png" alt="Athletico Paranaense" loading="lazy">
+          <img src="img/cliente-total-engenharia.png" alt="Total Engenharia" loading="lazy">
+          <img src="img/cliente-arce.png" alt="Arce" loading="lazy">
+          <img src="img/cliente-dunamis.png" alt="Dunamis Construtora" loading="lazy">
+          <img src="img/cliente-engefy.png" alt="Construtora Engefy" loading="lazy">
+          <img src="img/cliente-jcp-construtora.png" alt="JCP Construtora" loading="lazy">
+          <img src="img/cliente-chesiquimica.png" alt="Chesiquimica" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head"><h2 id="close-h">Chega de infiltração</h2><p class="t-lead">Orçamento gratuito e sem compromisso. Respondemos rápido pelo WhatsApp.</p></div>
+      <a class="btn btn--primary btn--xl" href="https://wa.me/5541995776745?text=Ol%C3%A1%2C%20quero%20um%20or%C3%A7amento%20de%20impermeabiliza%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">Pedir orçamento<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-5">
+          <a class="nav__logo" href="#top"><img class="brand-leaf" src="img/folha-navy.png" alt="" width="139" height="168">Oliveira Impermeabilizações</a>
+          <p class="footer__lede">Impermeabilização em Curitiba e Região Metropolitana. Garantia de 10 anos, ABNT NBR 9952.</p>
+        </div>
+        <div class="span-3 start-7 footer__col"><h4>Serviços</h4><ul><li><a href="#servicos">Lajes e coberturas</a></li><li><a href="#servicos">Fundações e cortinas</a></li><li><a href="#servicos">Reservatórios e piscinas</a></li><li><a href="#manta">Manta asfáltica</a></li></ul></div>
+        <div class="span-3 footer__col"><h4>Contato</h4><ul><li><a href="https://wa.me/5541995776745" target="_blank" rel="noopener noreferrer">WhatsApp (41) 99577-6745</a></li><li>Curitiba e região</li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Oliveira Impermeabilizações</span>
+        <span>Fotografias das obras da Oliveira Impermeabilizações</span>
+      </div>
+    </div>
+  </div>
+  <a class="wa-float" data-whatsapp href="https://wa.me/5541995776745" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-1-2.2-1-.3-.2-.5-.2-.7.1l-1 1.2c-.2.2-.4.3-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6 0-.9.4-.3.3-1.1 1.1-1.1 2.7s1.2 3.2 1.3 3.4c.2.2 2.3 3.5 5.6 4.9 2.1.9 2.9 1 4 .8.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5 0-.2-.3-.3-.6-.4Z"/></svg>
+</a>
+
+</footer>
+
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="js/camadas3d.js"></script>
+</body>
+</html>
